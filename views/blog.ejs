@@ -1,0 +1,36 @@
+<%- include("partials/header.ejs") %>
+
+<div class="blog-container">
+
+    <h1 class="blog-title"><%= title %></h1>
+
+    <div class="blog-content">
+        <p><%= body %></p>
+    </div>
+
+    <div class="blog-actions">
+
+        <a href="/edit/<%= id %>" class="edit-link">
+            <button class="edit-btn">Edit</button>
+        </a>
+
+        <form
+            class="delete-form"
+            onsubmit="return sureDelete()"
+            action="/delete/<%= id %>"
+            method="post"
+        >
+            <button class="delete-btn">Delete</button>
+        </form>
+
+    </div>
+
+</div>
+
+<script>
+    function sureDelete() {
+        return confirm("Are you sure you want to delete this blog?")
+    }
+</script>
+
+<%- include("partials/footer.ejs") %>

@@ -1,0 +1,38 @@
+<%- include("partials/header.ejs") %>
+
+<div class="create-container">
+
+    <h2 class="create-heading">Create a New Blog</h2>
+
+    <form class="blog-form" action="/submit" method="post">
+
+        <input
+            type="text"
+            name="title-blog"
+            id="title-blog"
+            class="blog-title-input"
+            placeholder="Title goes here"
+            required
+        >
+
+        <textarea
+            name="blog"
+            id="blog"
+            class="blog-content-input"
+            placeholder="Start writing..."
+            required
+        ></textarea>
+
+        <input
+            type="submit"
+            name="blog-complete"
+            id="blog-complete"
+            class="submit-btn"
+            value="Publish Blog"
+        >
+
+    </form>
+
+</div>
+
+<%- include("partials/footer.ejs") %>

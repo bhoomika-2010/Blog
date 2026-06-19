@@ -1,0 +1,27 @@
+<%- include("partials/header.ejs") %>
+
+<div class="home-container">
+
+    <a href="/create" class="create-link">
+        <button class="create-btn">Create Blog</button>
+    </a>
+
+    <h2 class="blogs-heading parisienne-regular">My Blogs</h2>
+
+    <div class="blogs-container">
+        <% if(locals.title){ %>
+            <% for(let i = 0; i < title.length; i++){ %>
+
+                <a href="/blog/<%= title[i].id %>" class="blog-link">
+                    <button class="blog-btn">
+                        <%= title[i].title %>
+                    </button>
+                </a>
+
+            <% } %>
+        <% } %>
+    </div>
+
+</div>
+
+<%- include("partials/footer.ejs") %>

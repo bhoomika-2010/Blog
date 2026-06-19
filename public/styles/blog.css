@@ -1,0 +1,86 @@
+.blog-container{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.blog-title{
+    color: #1b4332;
+    font-size: 42px;
+    margin-bottom: 25px;
+    word-wrap: break-word;
+}
+
+.blog-content{
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+
+    margin-bottom: 30px;
+}
+
+.blog-content p{
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    white-space: pre-wrap;
+}
+
+.blog-actions{
+    display: flex;
+    gap: 15px;
+}
+
+.edit-link{
+    text-decoration: none;
+}
+
+.edit-btn{
+    padding: 12px 24px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #40916c;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.edit-btn:hover{
+    background-color: #2d6a4f;
+}
+
+.delete-form{
+    display: inline;
+}
+
+.delete-btn{
+    padding: 12px 24px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #d62828;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.delete-btn:hover{
+    background-color: #a4161a;
+}

@@ -1,0 +1,37 @@
+<%- include("partials/header.ejs") %>
+
+<div class="edit-container">
+
+    <h2 class="edit-heading">Edit Blog</h2>
+
+    <form class="edit-form" action="/edit/<%= id %>" method="post">
+
+        <input
+            type="text"
+            name="blog-title"
+            id="blog-title"
+            class="edit-title-input"
+            value="<%= title %>"
+            required
+        >
+
+        <textarea
+            name="blog-content"
+            id="blog-content"
+            class="edit-content-input"
+            required
+        ><%= content %></textarea>
+
+        <input
+            type="submit"
+            name="save-blog"
+            id="save-blog"
+            class="save-btn"
+            value="Save Changes"
+        >
+
+    </form>
+
+</div>
+
+<%- include("partials/footer.ejs") %>

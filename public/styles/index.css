@@ -1,0 +1,99 @@
+.home-container{
+    max-width: 900px;
+    margin: 0 auto;
+    min-height: 100%;
+    display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+/* Create Button */
+.create-link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding-top: 50px;
+}
+
+.create-btn{
+    
+    background-color:#0f482d;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 24px;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+    
+}
+
+.create-btn:hover{
+    background-color: #2d6a4f;
+}
+
+/* Heading */
+.blogs-heading{
+    margin-top: 15px;
+    margin-bottom: 20px;
+
+    color: #0f482d;
+    font-size: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+
+/* Blog List */
+.blogs-container{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.blog-link{
+    text-decoration: none;
+}
+
+.blog-btn{
+    width: 100%;
+
+    text-align: left;
+
+    padding: 15px 20px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #d8f3dc;
+    color: #1b4332;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.blog-btn:hover{
+    background-color: #95d5b2;
+}
+
+
+.parisienne-regular {
+  font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-weight: bold;
+}
+
+
+

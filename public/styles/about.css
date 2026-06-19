@@ -1,0 +1,51 @@
+.about-container{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.about-title{
+    text-align: center;
+    font-size: 100px;
+    color: #1b4332;
+    margin-bottom: 25px;
+}
+
+.about-subtitle{
+    color: #174531;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.brand-name{
+    
+    font-weight: bold;
+}
+
+.about-text{
+    font-size: 18px;
+    line-height: 1.8;
+    color: #2d2d2d;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.about-closing{
+    margin-top: 30px;
+    color: #0c2e1f;
+    font-size: 24px;
+}
+
+.about-team{
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #123426;
+}
+.parisienne-regular {
+  font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-weight: bold;
+}
